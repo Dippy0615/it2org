@@ -21,4 +21,4 @@ Uses pytrax: https://github.com/ramen/pytrax
 ```
 python it2org.py filename.it outfile.org
 ```
-where 'infile.it' is the name of your song, and 'outfile.org' is the name for the converted .org.
+where 'filename.it' is the name of your song, and 'outfile.org' is the name for the converted .org.
